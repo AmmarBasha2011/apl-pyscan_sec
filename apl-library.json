@@ -1,0 +1,20 @@
+{
+  "name": "pyscan_sec",
+  "package": "pyscan-sec",
+  "version": "1.0.0",
+  "title": "مكتبة pyscan_sec — مكتبة pyscan للغة APL للغة APL",
+  "description": "مكتبة pyscan للغة APL. كلمات عربية للغة APL تلف حزمة pyscan.",
+  "entry": "pyscan_sec_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyscan-sec"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyscan_sec"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyscan_sec"
+}
